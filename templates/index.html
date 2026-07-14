@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>YouTube Video Fetcher</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow">YouTube downloader</p>
+        <h1>Fetch a video URL and get a download button.</h1>
+        <p class="subcopy">Paste a direct YouTube video URL. Only download videos you own or have permission to save.</p>
+
+        <form id="fetch-form" class="fetch-card">
+          <label for="url">YouTube video URL</label>
+          <div class="fetch-row">
+            <input id="url" name="url" type="url" placeholder="https://www.youtube.com/watch?v=..." required />
+            <button type="submit">Fetch</button>
+          </div>
+          <p id="status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section id="result" class="result hidden" aria-live="polite">
+        <img id="thumbnail" alt="Video thumbnail" />
+        <div class="result-copy">
+          <p id="duration" class="duration"></p>
+          <h2 id="title"></h2>
+          <p id="author"></p>
+          <a id="download" class="download" href="#">Download video</a>
+        </div>
+      </section>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
